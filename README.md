@@ -82,7 +82,7 @@
 - Built a responsive UI with **Tailwind CSS** and **MUI** for a seamless user experience.
 - Added advanced search and filtering features for quick content discovery.
 
-**Tech Stack:** React · Node.js · Express · MongoDB · Tailwind CSS · MUI
+**Tech Stack:** React · Node.js · Express · MongoDB · Tailwind CSS · JWT
 
 ---
 
@@ -94,7 +94,7 @@
 - Designed a responsive UI with reusable React components for smooth navigation.
 - Optimized backend APIs and database queries for improved performance and scalability.
 
-**Tech Stack:** HTML · CSS · JavaScript · Firebase · Firestore · (React, Node.js, Express when applicable)
+**Tech Stack:** React · Node.js · Express · MongoDB  · Tailwind CSS
 
 
 ---
