@@ -137,6 +137,3 @@
 
 
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Ubuntu&color=%230EAA20&vCenter=true&lines=Thanks+for+visiting!+Keep+Coding+🚀;Let's+build+something+amazing+together!💻" />
-</p>
